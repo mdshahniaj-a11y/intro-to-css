@@ -1,0 +1,18 @@
+.blog{
+    background-color: bisque;
+    width: 400px;
+    margin: 50px;
+    box-shadow: 20px 20px 50px blue;
+}
+#hero{
+    background-color: rgb(194, 152, 241);
+    background-image: url(1.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    height: 1200px;
+}
+#hero h1{
+    text-align: center;
+    padding-top: 50px;
+}
